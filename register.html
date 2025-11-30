@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donor Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Donor Registration</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="request.html">Request</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+</header>
+
+<section class="form-section">
+    <form id="donorForm">
+        <h2>Donor Form</h2>
+
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="number" id="age" placeholder="Age" required>
+        <select id="blood">
+            <option value="">Select Blood Group</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>O+</option><option>O-</option>
+            <option>AB+</option><option>AB-</option>
+        </select>
+        <input type="text" id="phone" placeholder="Phone Number" required>
+        <input type="text" id="city" placeholder="City" required>
+
+        <button type="submit" class="btn">Submit</button>
+    </form>
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
